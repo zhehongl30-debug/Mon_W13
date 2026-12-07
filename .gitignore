@@ -1,0 +1,17 @@
+# Python & Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Streamlit Secrets (資安紅線：絕對不可上傳金鑰與 GAS /exec 網址)
+.streamlit/secrets.toml
+streamlit/secrets.toml
+*.toml.local
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
